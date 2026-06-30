@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Calc</string>
+    <string name="add">+</string>
+    <string name="subtract">−</string>
+    <string name="multiply">×</string>
+    <string name="divide">÷</string>
+    <string name="sin">sin</string>
+    <string name="cos">cos</string>
+    <string name="tan">tan</string>
+    <string name="sinh">sinh</string>
+    <string name="cosh">cosh</string>
+    <string name="tanh">tanh</string>
+    <string name="hint_num1">Enter first number</string>
+    <string name="hint_num2">Enter second number</string>
+    <string name="result_prefix">Result: </string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error">Error</string>
+    <string name="standard">Standard</string>
+
+    <!-- New Calculator Labels -->
+    <string name="ac">AC</string>
+    <string name="percent">%</string>
+    <string name="sqrt">√</string>
+    <string name="pi">π</string>
+    <string name="backspace">⌫</string>
+    <string name="square">x²</string>
+    <string name="cube">x³</string>
+    <string name="asin">sin⁻¹</string>
+    <string name="acos">cos⁻¹</string>
+    <string name="atan">tan⁻¹</string>
+    <string name="exp">eˣ</string>
+    <string name="inv">1/x</string>
+    <string name="plus_minus">±</string>
+    <string name="fact">n!</string>
+    <string name="equal">=</string>
+    <string name="dot">.</string>
+    <string name="lparen">(</string>
+    <string name="rparen">)</string>
+
+    <string name="num0">0</string>
+    <string name="num1">1</string>
+    <string name="num2">2</string>
+    <string name="num3">3</string>
+    <string name="num4">4</string>
+    <string name="num5">5</string>
+    <string name="num6">6</string>
+    <string name="num7">7</string>
+    <string name="num8">8</string>
+    <string name="num9">9</string>
+    <string name="zero">0</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="calc_background">#171717</color>
+    <color name="btn_ac">#FFB70B</color>
+    <color name="btn_op">#323232</color>
+    <color name="btn_num">#2C2C2C</color>
+</resources>
